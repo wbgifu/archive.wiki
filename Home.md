@@ -23,7 +23,7 @@ WordBenchについては[こちらを参照](http://wordbench.org/about/)くだ�
 
 ## 全ての参加者さんに必ず確認していただきたい情報
 
-* 利用時の注意事項
+* [利用時の注意事項](https://github.com/wbgifu/archive/wiki/Note_on_use)
 * WordBench岐阜のお約束
 
 ## WordBench岐阜モデレーター
