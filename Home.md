@@ -1,3 +1,10 @@
+# Wiki index
+|回|テーマ|
+|-----|-----|
+|第0回|みんなで作っていこう、岐阜のWordPressコミュニティ。自己紹介＆意見交換会|
+|第1回|WordPressもくもく会|
+|第2回|記事を投稿する方法と便利な機能について|
+
 # WordBench岐阜とは
 WordBench岐阜では「**初心者一人でも来られるコミュニティ**」にするべく配慮しています。こういったIT系・プログラミング系の勉強会の多くは、外部から見るとどうしても入っていくハードルが高く感じられる傾向にあります。
 
@@ -14,18 +21,16 @@ WordBenchについては[こちらを参照](http://wordbench.org/about/)くだ�
 * Facebookグループ（開催日程や内容について相談）：[https://www.facebook.com/groups/wordbenchgifu/](https://www.facebook.com/groups/wordbenchgifu/)
 * 参加申込サービス（connpass）:[https://wbgifu.connpass.com/](https://wbgifu.connpass.com/)
 
-## 活動履歴
-|回|テーマ|
-|-----|-----|
-|第0回|みんなで作っていこう、岐阜のWordPressコミュニティ。自己紹介＆意見交換会|
-|第1回|WordPressもくもく会|
-|第2回|記事を投稿する方法と便利な機能について|
+## 全ての参加者さんに必ず確認していただきたい情報
+
+* 利用時の注意事項
+* WordBench岐阜のお約束
 
 ## WordBench岐阜モデレーター
 * 久野 晃司 ([OleinDesign](http://olein-design.com)) ([Twitter](http://twitter.com/Olein_jp))
 
 ## 開催場所は？
-みんなの森　ぎふメディアコスモスは、「知の拠点」の役割を担う市立中央図書館、「絆の拠点」となる市民活動交流センター、多文化交流プラザ及び「文化の拠点」となる展示ギャラリー等からなる複合施設です。
+「みんなの森　ぎふメディアコスモス」のスタジオをお借りして開催しています。こちらは、「知の拠点」の役割を担う市立中央図書館、「絆の拠点」となる市民活動交流センター、多文化交流プラザ及び「文化の拠点」となる展示ギャラリー等からなる複合施設です。
 （引用元：http://g-mediacosmos.jp/cosmos/about.html）
 
 ## あった方が良い持ち物
