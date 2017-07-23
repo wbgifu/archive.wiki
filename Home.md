@@ -18,7 +18,7 @@ WordBenchについてはこちら：http://wordbench.org
 |第5回|【申請中】2017年11月11日（土） 10:30〜13:00|メディアコスモス あつまるスタジオ|
 
 ## WordBench岐阜モデレーター
-* 久野 晃司 ([OleinDesign](http://olein-design.com)) [Twitter](http://twitter.com/Olein_jp)
+* 久野 晃司 ([OleinDesign](http://olein-design.com)) ([Twitter](http://twitter.com/Olein_jp))
 
 # WordBenchとは
 WordPressを好きな人・興味のある人が集まって構成される地域コミュニティです。
