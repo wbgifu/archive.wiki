@@ -6,6 +6,7 @@ WordBenchについてはこちら：http://wordbench.org
 * Twitter: [@wbgifu](https://twitter.com/wbgifu)
 * Facebookページ（主に告知）: [https://www.facebook.com/wbgifu/](https://www.facebook.com/wbgifu/)
 * Facebookグループ（開催日程や内容について相談）：[https://www.facebook.com/groups/wordbenchgifu/](https://www.facebook.com/groups/wordbenchgifu/)
+* 参加申込サービス（connpass）:[https://wbgifu.connpass.com/](https://wbgifu.connpass.com/)
 
 ## 活動履歴
 |回|日時|場所|テーマ|
