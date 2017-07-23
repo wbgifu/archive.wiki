@@ -3,4 +3,4 @@
 * [WordBench岐阜における約束](https://github.com/wbgifu/archive/wiki/Promise)
 
 #### 参加申込&次回開催
-![connpassへ](../wiki/images/qr-to-connpass.jpg)
+![connpassへ](https://github.com/wbgifu/archive/wiki/images/qr-to-connpass.jpg)
