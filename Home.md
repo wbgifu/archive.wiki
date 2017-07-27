@@ -42,3 +42,6 @@ WordBenchについては[こちらを参照](http://wordbench.org/about/)くだ�
 ## インターネット接続環境について
 
 * 会場に有線LANが１つ用意されているので、そちらをMacに接続してWi-Fiを飛ばして共有します
+
+## 参加募集開始のメール通知を最速で得る方法
+[connpassで最新開催情報を得るためにグループに参加する方法](https://github.com/wbgifu/archive/wiki/How_to_join_connpass_group)
